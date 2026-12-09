@@ -1,0 +1,6 @@
+image,method,bridges,added_pixels,prediction_source,prediction_or_load_seconds,postprocessing_seconds,compute_seconds
+01_whale.png,hybrid,17,179,cadmium_onnx + flat_pytorch,12.887150299997302,0.45924419999937527,13.346394499996677
+02_wavy_hair.png,hybrid,4,45,cadmium_onnx + flat_pytorch,11.126844599988544,0.4303263000037987,11.557170899992343
+03_curly_hair.png,hybrid,22,255,cadmium_onnx + flat_pytorch,10.69661320000887,0.9089976999966893,11.605610900005559
+04_ponytail.png,hybrid,7,80,cadmium_onnx + flat_pytorch,10.707870199985337,0.4167861999885645,11.124656399973901
+05_long_wavy_hair.png,hybrid,4,44,cadmium_onnx + flat_pytorch,11.624818799988134,0.355819500022335,11.980638300010469

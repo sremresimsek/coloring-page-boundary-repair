@@ -1,0 +1,6 @@
+image,method,bridges,added_pixels,prediction_source,prediction_or_load_seconds,postprocessing_seconds,compute_seconds
+01_front_face.png,hybrid,18,153,cadmium_onnx + flat_pytorch,4.351096099999268,0.482168599992292,4.83326469999156
+02_side_flower.png,hybrid,7,52,cadmium_onnx + flat_pytorch,18.48439800000051,1.434804799995618,19.91920279999613
+03_seal.png,hybrid,37,330,cadmium_onnx + flat_pytorch,20.836018800007878,8.477937700023176,29.313956500031054
+04_bun_face.png,hybrid,21,286,cadmium_onnx + flat_pytorch,29.99279360001674,1.802948299999116,31.795741900015855
+05_jellyfish.png,hybrid,40,139,cadmium_onnx + flat_pytorch,23.303603699983796,2.430393799993908,25.733997499977704

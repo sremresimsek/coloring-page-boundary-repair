@@ -1,0 +1,24 @@
+# Environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+cache/
+outputs/
+# External models and code (download separately)
+models/*
+!models/PUT_MODEL_HERE.txt
+third_party/
+*.onnx
+*.pth
+*.pt
+*.npz
+# Only benchmark ground truth is tracked among NumPy arrays
+*.npy
+!data/test_dataset/ground_truth/*.npy
+# Private original brief/reference files are not needed for execution
+private_evidence/
+data/case_brief.pdf
+data/reference/
+*.zip
+.env

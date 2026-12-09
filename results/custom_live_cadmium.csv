@@ -1,0 +1,6 @@
+image,method,bridges,added_pixels,prediction_source,prediction_or_load_seconds,postprocessing_seconds,compute_seconds
+01_front_face.png,cadmium,19,160,cadmium_onnx,4.752668800007086,0.3643834000104107,5.117052200017497
+02_side_flower.png,cadmium,7,52,cadmium_onnx,16.032208699994953,0.6414715000137221,16.673680200008675
+03_seal.png,cadmium,33,283,cadmium_onnx,21.05631740001263,6.012126800022088,27.06844420003472
+04_bun_face.png,cadmium,21,286,cadmium_onnx,28.688987100002123,0.9927083000075072,29.68169540000963
+05_jellyfish.png,cadmium,40,137,cadmium_onnx,13.974706399982097,0.9571534999995492,14.931859899981646

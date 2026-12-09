@@ -1,0 +1,6 @@
+image,method,bridges,added_pixels,prediction_source,prediction_or_load_seconds,postprocessing_seconds,compute_seconds
+01_whale.png,cadmium,17,178,cadmium_onnx,9.83235219999915,0.22022049999213777,10.052572699991288
+02_wavy_hair.png,cadmium,4,45,cadmium_onnx,8.040398899989668,0.1411931999900844,8.181592099979753
+03_curly_hair.png,cadmium,21,253,cadmium_onnx,7.958891499991296,0.3358318000100553,8.294723300001351
+04_ponytail.png,cadmium,4,20,cadmium_onnx,12.763715200009756,0.3597933999844827,13.123508599994238
+05_long_wavy_hair.png,cadmium,4,41,cadmium_onnx,10.82630089999293,0.20608599999104626,11.032386899983976
